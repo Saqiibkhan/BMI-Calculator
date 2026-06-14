@@ -1,0 +1,3 @@
+# BMI Calculator
+# Python 3.10+ with Tkinter is required.
+# No third-party packages are needed for this project.
